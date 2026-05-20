@@ -1,0 +1,25 @@
+{
+  "name": "biobloom-ai",
+  "version": "1.0.0",
+  "description": "BioBloom ✿ — Kawaii AP Bio study buddy powered by Gemini API",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "keywords": [
+    "biology",
+    "ai",
+    "gemini",
+    "study-buddy",
+    "kawaii"
+  ],
+  "author": "Daddy Thonmoy",
+  "license": "MIT"
+}
