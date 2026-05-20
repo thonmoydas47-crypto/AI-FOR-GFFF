@@ -185,7 +185,7 @@ function initBioBloomEngine() {
     }
   }, 20);
 }
-}
+
 
 // Boot up engines on load
 window.addEventListener('DOMContentLoaded', initBioBloomEngine);
